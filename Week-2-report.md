@@ -1,5 +1,5 @@
 # 28.03
-First we planned how we are going to proceed with the project and found online an [arduino shield schematic](http://www.instructables.com/id/DIY-Arduino-Motor-Shield-L298N-Chip-2-4-Amps-/) we could use in our project. Also we discussed different [deisgns](https://github.com/hullu198/PODF_rc_car/wiki/car-design/)
+First we planned how we are going to proceed with the project and found online an [arduino shield schematic](http://www.instructables.com/id/DIY-Arduino-Motor-Shield-L298N-Chip-2-4-Amps-/) we could use in our project. Also we discussed different [deisgns](https://github.com/hullu198/PODF_rc_car/wiki/Design/)
 
 # 29.3
 We also discussed which [parts](https://github.com/hullu198/PODF_rc_car/wiki/parts/) we need, and sent the list to course instructors.
