@@ -15,3 +15,18 @@ Part information found:
 # 10.04
 
 We continue doing the circuit board, but have to stop when starting to design track positions.
+
+# 13.04
+
+### Bill of materials
+* 2 x H-bridge: model 620-1428-1-ND
+* 2 x dc-motor: model 1568-1161-ND
+* 2 x capacitor: model 0.22UF-0603-25V-10% (0.22UF) = 490-4935-2-ND (check)
+* 2 x capacitor: model 100UF-POLAR-10X10.5-63V-20% (100UF-POLAR) = 732-8522-2-ND (This one is only for 16V or below.)
+* 2 x resistor: from 0,25 Ω - 1 Ω.
+* Battery holder: BH26AASF-ND
+* Battery cable: BS6I-MC-ND 
+* BLUETOOTH HC-05
+
+### We finished arduino shield prototype, after finding an autoroute option from eagle
+![Arduino shield circuit board](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/Ciruitboard.JPG)
