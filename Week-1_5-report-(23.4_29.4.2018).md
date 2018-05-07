@@ -8,7 +8,8 @@ The shield gained it final form and traces.rml, pads.rml and cutout.rml were app
 
 
 # 25.4.2018
-We finally managed to cut the board
+We finally managed to cut the board.
+![Final version.](https://github.com/hullu198/PODF_rc_car/blob/master/arduino/board_v14.png)
 
 # 26.4.2018
 A tire was printed with the Sindoh 3D-printer.
