@@ -1,2 +1,2 @@
 # 2.4-8.4
-Determining the project.
+Designing the shield schematic and designing parts.
