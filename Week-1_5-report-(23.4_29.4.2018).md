@@ -13,6 +13,7 @@ We finally managed to cut the board.
 
 # 26.4.2018
 A tire was printed with the Sindoh 3D-printer.
+![](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/PDF_Wheel_3.jpeg)
 # 27.4.2018
 The second tire was 3d-printed.
 
