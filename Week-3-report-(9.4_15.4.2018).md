@@ -1,4 +1,4 @@
-# 9.04
+# 9.4
 
 We start focusing on creating the shield, and decide to start by adding the h-bridge to eagle. We follow autodesk blog tutorial for creating our own part.
 
@@ -12,11 +12,11 @@ Part information found:
   * 6-12 V
   * Max 90 rpm
 
-# 10.04
+# 10.4
 
 We continue doing the circuit board, but have to stop when starting to design track positions.
 
-# 13.04
+# 13.4
 
 ### Bill of materials
 * 2 x H-bridge: model 620-1428-1-ND
