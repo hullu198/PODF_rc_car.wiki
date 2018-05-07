@@ -22,3 +22,6 @@ We chose the second idea because the first one would have some problems when tur
 
 ## 3D-printable wheel
 ![3D-wheel](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/wheel.png)
+
+## The wheels were printed with the Sindoh 3D-printer.
+![Printed wheels](https://github.com/hullu198/PODF_rc_car/blob/master/docs/
