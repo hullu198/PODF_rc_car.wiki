@@ -13,7 +13,7 @@ In the summary report, reiterate the aim of the project (What was your final con
 The final product and its parts
 
 Describe the elements of your final artifact and how they were produced (who has done what, how has been produced: what software, hardware, equipment, processes, practices have been employed).
-The rc-car has
+The rc-car has:
 
 Arduino uno microcontroller
 Shield for arduino and to solder the components required
