@@ -2,8 +2,11 @@
 3.1 Aim of the project
 
 The idea:
+
 RC-car that is controlled with android phone via bluetooth connection
+
 Prospective features:
+
 Movement could be made with two separate motors
 This would also provide a solution to the vehicle’s turning related problems because in this case it would turn when motors ran in different speeds
 
