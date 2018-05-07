@@ -16,3 +16,5 @@ Design for the possible cover was discussed. Making a cover for the car by meldi
 
 Supports for the front wheels motors was considered because we were worried that only using glue gun wouldn't give the motors enough support.
 
+# 3.5 - 4.5
+The acquired components were soldered to our board. Because a mistake was made during soldering, some parts had to be redone. The pins were connected in a wrong way.
