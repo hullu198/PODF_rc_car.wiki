@@ -6,3 +6,6 @@ New Schematics for new working board was made.
 Changes was made, but new copper plate was to convexed. Failed board on Picture 2
 ![Picture 2 "failed board"](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/Boardfailedversion17.jpg)
 
+17th version of board. Picture 3 ![Workin model ver.17](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/Boardversion17.jpg)
+
+Next step is the solvering.
