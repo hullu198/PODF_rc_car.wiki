@@ -1,0 +1,5 @@
+#22.5-24.5 
+New board was made and first board that me carved with SRM20-cutter was huge failure, because machine didn't take into account board's convexion. Because of that new board  had to be made. On next board SRM20-cutter made mistakes because boards inversion was flipped. This can be seen on picture 1 ![Picture1 "failed board"](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/Boardfailedversion16.jpg)
+
+New Schematics for new working board was made.
+
