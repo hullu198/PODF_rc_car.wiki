@@ -3,3 +3,6 @@ New board was made and first board that me carved with SRM20-cutter was huge fai
 
 New Schematics for new working board was made.
 
+Changes was made, but new copper plate was to convexed. Failed board on Picture 2
+![Picture 2 "failed board"](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/Boardfailedversion17.jpg)
+
