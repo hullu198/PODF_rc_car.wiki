@@ -9,3 +9,7 @@ Changes was made, but new copper plate was to convexed. Failed board on Picture 
 17th version of board. Picture 3 ![Workin model ver.17](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/Boardversion17.jpg)
 
 Next step is the solvering.
+
+Board almost ready. Picture 4 ![Board 17 almost ready](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Board17almostrdy.jpg)
+
+We are working now . Video [Motors working](https://raw.githubusercontent.com/hullu198/PODF_rc_car/master/docs/Motorsmove.mp4)
