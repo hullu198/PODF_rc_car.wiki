@@ -1,4 +1,5 @@
 3. Summary report PODF_RC_CAR
+
 3.1 Aim of the project
 
 The idea:
@@ -59,11 +60,25 @@ x2 100V diodes
 
 4.2K OHM resistor
 
+![](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/Boardversion17.jpg)
+
+[Wheels working mp4](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Motorsmove.mp4)
+
+Second version of the circuit board had still some issues to cope with. It was told to use NPN PN2222ATFR transistors as our controlling transistors. When everything was soldered and circuit board was tested, transistor burned. When asked, Antti told us that that kind of transistors would need ~4k ohm resistors in front of them, so those were added. For some reason with the second circuit bluetooth seemed not to work at all. This was unexpected because the bluetooth circuit is identical with earlier prototype(and with the previous board it worked out) and kind of separate from the other components. Bluetooth was tested and the chip was not broken. Wheels turned properly though so bluetooth was the thing not working now.
 
 
 We made car's hull with lasercutter and rest of needed components with 3dprinter.
 
 3.3 Lessons learned
+
+Our group had no previous experience with designing circuit boards, 3d-modeling or laser cutting and minimal background with soldering. So needless to say that basically everything was new and needed a huge learning process and countless of work hours. 
+
+During the course we learned
+* How to create a circuit board with eagle and how to manufacture it using a carving machine
+* How to design a 3d-model with Autodesk Fusion and how to 3d-print/lasercut those models
+* A lot more of electric components and of their usage
+* 
+
 
 The following reflections by indvidual members and/or as entire team:
 
