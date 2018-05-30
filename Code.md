@@ -22,7 +22,9 @@ void setup() {
   currentTime = millis();
   lastCommandTime = currentTime;
 }
-
+```
+It was decided to discard all but the latest command from bluetooth, so that responsivity of the car can be retained
+```
 void loop() {
   // clear all but the latest byte/command to prevent "backlog"
   while (Serial.available() > 0) {
