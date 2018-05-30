@@ -8,6 +8,8 @@ RC-car that is controlled with android phone via bluetooth connection
 
 Prospective features:
 
+![](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/proto%204.jpg)
+
 Movement could be made with two separate motors
 This would also provide a solution to the vehicle’s turning related problems because in this case it would turn when motors ran in different speeds
 
@@ -42,11 +44,12 @@ Shield for arduino and to solder the components required (Designed with eagle, p
 
 4 x resistor: from 1 Ω
 
-![](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/PDF_Wheel_3.jpeg)
-
 Battery cable: BS6I-MC-ND
 
 BLUETOOTH HC-05
+
+![](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/PDF_Wheel_3.jpeg)
+![](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/PDF_Project_Car.jpeg)
 
 The first vehicle had some connectivity issues. Sometimes everything including the wheels and the bluetooth worked perfectly fine, and sometimes nothing worked at all. Vehicle was meant to be used with 9 volts and it worked with 7.2-8 volts and then suddenly it did not do anything when more voltage was applied. It was figured out that this would be caused by circuit boards wiring cause it had some wires going under h-bridges: later was acknowledged that h-bridge type that was used had a conducting heatsink at the bottom so that could explain the connectivity issues faced. It was thought that the best plan to produce a working vehicle was to start creating a new pcb from scratch. 
 
@@ -72,7 +75,7 @@ Second version of the circuit board had still some issues to cope with. It was t
 Antti checked the board and noted that the second pcb was carved on 2-sided FR4 panel. The other side of the board, the one empty with normal FR1 panel(it was out of stock) was causing short circuit. This most likely caused the largest problems, because soldering seemed to be fine otherwise and we replaced burned ones with brand new transistors and added the 4,2k ohm resistors before them.
 
 
-We made car's hull with lasercutter and rest of needed components with 3dprinter.
+We made car's trunk and frames with lasercutter and wheels and motor holders with 3dprinter.
 
 3.3 Lessons learned
 
@@ -82,15 +85,22 @@ During the course we learned
 * How to create a circuit board with eagle and how to manufacture it using a carving machine
 * How to design a 3d-model with Autodesk Fusion and how to 3d-print/lasercut those models
 * A lot more of electric components and of their usage
-* 
+* To document things when they go right or wrong: we did not take video material of the first prototype version working
 
 
-The following reflections by indvidual members and/or as entire team:
+What recommendations would you give to others doing a similar project?
+* Keep things simple and only make things fancier if got extra time
+* Make sure that you are allowed to make circuit lines go under certain components
+* Always ask teachers about possible imperfections or things that would need to be added: it's a lot easier to make adjustments in time
 
-    What lessons (skills, knowledge, practices) have you learned?
-    What recommendations would you give to others doing a similar project?
-    What ideas you got for future work or study?
+What ideas you got for future work or study?
+
+This course gave us a lot of courage to work around own projects. Hopefully we will create many projects on our spare time in the future
 
 3.4 Feedback to course responsibles
 
- Any feedback you want to leave to course responsibles as individual members and/or as a team.
+In overall course was really wonderful and educational. During the course we used many new programs, for example Fusion and Eagle. When Fusion was introduced we created an example 3d-model during the lesson, if we had done something similar with Eagle it might have been a bit deeper introduction to the quite complex program. On a second note the eagle tutorials linked were really helpful and fulfilled their purpose.
+
+[PowerPoint presentation(Prototype1)](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Bluetooth%20controllable%20rc-vehicle.pptx)
+
+This wikipage(Final presentation) is a short summary of the documentation, for deeper information check the weekly reports of the project and the files found in repositories.
