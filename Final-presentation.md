@@ -10,14 +10,12 @@ Prospective features:
 Movement could be made with two separate motors
 This would also provide a solution to the vehicle’s turning related problems because in this case it would turn when motors ran in different speeds
 
-After we started working we discovered that our initial project were too complex, so we decided to drop sensor after consulting from Iván. Final models design's idea was to make it as simple as we can.  Our idea of making the cars cabin was to sculpture a mould, but it was too much work for this course by Iván's opinion. 
-In the summary report, reiterate the aim of the project (What was your final concept and how did you arrive at it, what design choices and fabrication decisions you made in the process).
+After we started working we discovered that our initial project were too complex, so we decided to drop sensor after consulting from Iván. Final models design's idea was to make it as simple as we can.  Our idea of making the cars cabin was to sculpture a mold, but it was too much work for this course by Iván's opinion. 
 
-The final product and its parts
 
-Describe the elements of your final artifact and how they were produced (who has done what, how has been produced: what software, hardware, equipment, processes, practices have been employed).
+In the end, we made two different solutions for the prototype, the first one had 2 h-bridges so its wheels could be fully controlled with Arduino. Problems were encountered with that prototype, specified further down the report. The first prototype was abandoned. The second prototype was meant to be simpler due the lack of time and to avoid problems that might be caused by the complexity. Its main idea was to control wheels with NPN-transistors and diodes.
 
-The rc-car has:
+The fist prototype had:
 
 Arduino uno microcontroller
 
@@ -41,22 +39,30 @@ Shield for arduino and to solder the components required (Designed with eagle, p
 
 2 x capacitor: model 100UF-POLAR-10X10.5-63V-20% (100UF-POLAR) = 732-8522-2-ND (This one is only for 16V or below.)
 
-4 x resistor: from 0,25 Ω - 1 Ω
+4 x resistor: from 1 Ω
 
 Battery cable: BS6I-MC-ND
 
 BLUETOOTH HC-05
 
+The first vehicle had some connectivity issues. Sometimes everything including the wheels and the bluetooth worked perfectly fine, and sometimes nothing worked at all. Vehicle was meant to be used with 9 volts and it worked with 7.2-8 volts and then suddenly it did not do anything when more voltage was applied. It was figured out that this would be caused by circuit boards wiring cause it had some wires going under h-bridges: later was acknowledged that h-bridge type that was used had a conducting heatsink at the bottom so that could explain the connectivity issues faced. It was thought that the best plan to produce a working vehicle was to start creating a new pcb from scratch. 
+
+The second prototype:
+
+New components used:
+
+x3 1K OHM resistor
+
+x2 PN2222ATFR NPN
+
+x2 100V diodes
+
+4.2K OHM resistor
+
+
 
 We made car's hull with lasercutter and rest of needed components with 3dprinter.
 
-Illustrate the process, steps, intermediate and final results with pictures and videos.
-
-Add links to the source files. All the source files should be stored in the repository.
-
-Add links to binary files (if they are created) and store the binary file in the repository.
-
-Add the presentation file (e.g., the power point file) and the link to it.
 3.3 Lessons learned
 
 The following reflections by indvidual members and/or as entire team:
