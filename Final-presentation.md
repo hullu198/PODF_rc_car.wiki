@@ -42,6 +42,8 @@ Shield for arduino and to solder the components required (Designed with eagle, p
 
 4 x resistor: from 1 Ω
 
+![](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Images/Photos/PDF_Wheel_3.jpeg)
+
 Battery cable: BS6I-MC-ND
 
 BLUETOOTH HC-05
@@ -65,6 +67,9 @@ x2 100V diodes
 [Wheels working mp4](https://github.com/hullu198/PODF_rc_car/blob/master/docs/Motorsmove.mp4)
 
 Second version of the circuit board had still some issues to cope with. It was told to use NPN PN2222ATFR transistors as our controlling transistors. When everything was soldered and circuit board was tested, transistor burned. When asked, Antti told us that that kind of transistors would need ~4k ohm resistors in front of them, so those were added. For some reason with the second circuit bluetooth seemed not to work at all. This was unexpected because the bluetooth circuit is identical with earlier prototype(and with the previous board it worked out) and kind of separate from the other components. Bluetooth was tested and the chip was not broken. Wheels turned properly though so bluetooth was the thing not working now.
+
+!!NOTE!!
+Antti checked the board and noted that the second pcb was carved on 2-sided FR4 panel. The other side of the board, the one empty with normal FR1 panel(it was out of stock) was causing short circuit. This most likely caused the largest problems, because soldering seemed to be fine otherwise and we replaced burned ones with brand new transistors and added the 4,2k ohm resistors before them.
 
 
 We made car's hull with lasercutter and rest of needed components with 3dprinter.
